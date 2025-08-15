@@ -71,6 +71,38 @@
             "icons/icon.png",
             "icons/app_icon.icns",
             "icons/app_icon.ico"
-        ]
+        ],
+        "windows": {
+            "certificateThumbprint": null,
+            "digestAlgorithm": "sha256",
+            "timestampUrl": "",
+            "tsp": false,
+            "wix": {
+                "language": "en-US",
+                "template": null,
+                "fragmentPaths": [],
+                "componentGroupRefs": [],
+                "componentRefs": [],
+                "featureGroupRefs": [],
+                "featureRefs": [],
+                "mergeRefs": [],
+                "skipWebviewInstall": false,
+                "license": null,
+                "enableElevatedUpdateTask": false,
+                "bannerPath": null,
+                "dialogImagePath": null,
+                "upgradeable": true
+            },
+            "nsis": {
+                "license": null,
+                "headerImage": null,
+                "sidebarImage": null,
+                "installerIcon": null,
+                "installMode": "currentUser",
+                "languages": ["English"],
+                "displayLanguageSelector": false,
+                "compression": "lzma"
+            }
+        }
     }
 }
